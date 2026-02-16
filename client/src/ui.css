@@ -1,0 +1,11 @@
+/* Utilitaires */
+.mt8 { margin-top: 8px; }
+.mt10 { margin-top: 10px; }
+.mt12 { margin-top: 12px; }
+.mt16 { margin-top: 16px; }
+.gap8 { gap: 8px; }
+.flex { display: flex; }
+.row { display: flex; align-items: center; }
+.spaceBetween { justify-content: space-between; }
+.wrap { flex-wrap: wrap; }
+.right { justify-content: flex-end; }
